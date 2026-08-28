@@ -1,14 +1,14 @@
 <template>
-    <NuxtLink :to="$switchLocalePath(props.localeCode)" :aria-current="active ? 'true' : undefined"
-        :hreflang="props.localeCode">
+    <button @click="setLocale(props.localeCode)" :aria-current="active ? 'true' : undefined"
+        :hreflang="props.localeCode" class="cursor-pointer">
         <div :class="classes">
             {{ props.localeName }}
         </div>
-    </NuxtLink>
+    </button>
 </template>
 
 <script setup lang="ts">
-const { locale } = useI18n()
+const { locale, setLocale } = useI18n()
 
 const props = defineProps<{
     localeCode: 'en-US' | 'es-ES',

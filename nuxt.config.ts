@@ -50,6 +50,7 @@ export default defineNuxtConfig({
     colorMode: false
   },
   i18n: {
+    strategy: 'no_prefix',
     defaultLocale: 'en-US',
     locales: [
       {code: 'es-ES', name: 'Español', file: 'es-ES.json'},
