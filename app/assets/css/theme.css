@@ -1,0 +1,17 @@
+@theme static {
+  /* Colors */
+  --color-text: #eae9e9;
+  --color-accent: #ec3013;
+  --color-accent-500: #ff563c;
+  --color-bg-terminal: #16100f;
+  --color-bg: #201e1d;
+  --color-neutral-700: #605d5d; 
+  /* Fonts */
+  --font-sans: Archivo;
+}
+
+:root {
+  --ui-bg: var(--color-bg);
+  --ui-text: var(--color-text);
+  --ui-text-highlighted: var(--color-accent-500);
+}

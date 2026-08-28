@@ -1,0 +1,25 @@
+.scan-lines {
+  position: fixed;
+  inset: 0;
+  height: 100vh;
+  width: 100vw;
+  z-index: 9000;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    180deg,
+    rgba(0,0,0,0.28) 0 1px,   /* barra oscura: 1px */
+    transparent      1px 3px  /* hueco: 2px */
+  );
+}
+
+@keyframes crtroll {
+  0%   { transform: translateY(-120%); }
+  100% { transform: translateY(calc(120% + 100vh)); }
+}
+
+.roll {
+  position: fixed; left: 0; right: 0; height: 30vh;
+  pointer-events: none;
+  background: linear-gradient(180deg, transparent, rgba(255,255,255,0.045), transparent);
+  animation: crtroll 15s linear infinite;
+}

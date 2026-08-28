@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+@import "./glow.css";
+@import "./scanlines.css";
+@import "./theme.css";
+
+/* body {
+    overflow: hidden !important;
+} */

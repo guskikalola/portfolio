@@ -1,0 +1,14 @@
+{
+  "wip": {
+    "comeBackLater": "Come back later"
+  },
+  "home": {
+    "welcome": "Software engineer. {highlight}",
+    "welcomeHighlight": "And admin of my own infrastructure",
+    "intro": "I run two product projects: voice bots that answer phone calls, tying together speech recognition, an LLM and synthesis, plus the telephony, payment and WhatsApp integrations.",
+    "stack": "Node.js and TypeScript on the backend, React on the frontend, PostgreSQL and AWS.",
+    "homelab": "On my own time I run a Proxmox homelab with about forty services: storage, media, a federated instance and a GPU box for local models. This site comes off that, not a hosting provider.",
+    "site": "Built with Nuxt, by hand.",
+    "sourceLink": "Source on GitHub"
+  }
+}

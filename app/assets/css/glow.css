@@ -1,0 +1,16 @@
+.glow {
+    text-shadow: currentColor 1px 0 10px;
+}
+
+.blink {
+    animation: blink 2s linear infinite alternate;
+}
+
+@keyframes blink {
+    from {
+        text-shadow: currentColor 1px 0 8px;
+    };
+    to {
+        text-shadow: currentColor 1px 0 5px;
+    };
+}
