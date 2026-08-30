@@ -14,9 +14,11 @@
       </template>
 
     </UHeader>
-    <UMain>
+    <UMain class="flex flex-col justify-center items-center">
       <ScanLines />
-      <NuxtPage />
+      <div class="max-w-max md:max-w-6xl">
+        <NuxtPage />
+      </div>
     </UMain>
     <!-- <UFooter></UFooter> -->
   </UApp>

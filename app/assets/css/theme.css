@@ -14,4 +14,5 @@
   --ui-bg: var(--color-bg);
   --ui-text: var(--color-text);
   --ui-text-highlighted: var(--color-accent-500);
+  --ui-primary: var(--color-accent-500);
 }

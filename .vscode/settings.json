@@ -6,5 +6,14 @@
     "strings": "on"
   },
   "tailwindCSS.classAttributes": ["class", "ui"],
-  "tailwindCSS.classFunctions": ["defineAppConfig"]
+  "tailwindCSS.classFunctions": [
+    "defineAppConfig"
+  ],
+  "i18n-ally.localesPaths": [
+    "i18n",
+    "i18n/locales",
+    "app/components/i18n"
+  ],
+  "i18n-ally.sourceLanguage": "en-US",
+  "i18n-ally.keystyle": "nested"
 }

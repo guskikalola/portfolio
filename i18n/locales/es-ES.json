@@ -10,5 +10,21 @@
     "homelab": "Por mi cuenta tengo un homelab en Proxmox con unos cuarenta servicios: almacenamiento, media, una instancia federada y una VM con GPU para modelos locales. Esta web sale de ahí, no de un hosting.",
     "site": "Hecha con Nuxt, a mano.",
     "sourceLink": "El código, en GitHub"
+  },
+  "contact": {
+    "me": "Escríbeme"
+  },
+  "terminal": {
+    "whoami": "el que se lee el código antes de preguntar",
+    "stack": {
+      "backend": "Backend: node, python",
+      "frontend": "Frontend: react, typescript, vue",
+      "database": "Database: redis, postgresql, mariadb",
+      "misc": "Misc: docker, git, linux"
+    },
+    "status": {
+      "open": "[OK] abierto a ofertas",
+      "learning": "[OK] ganas de aprender"
+    }
   }
 }

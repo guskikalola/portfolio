@@ -1,5 +1,5 @@
 .glow {
-    text-shadow: currentColor 1px 0 10px;
+    text-shadow: color-mix(in srgb, currentColor, white 20%) 0 0 15px;
 }
 
 .blink {
