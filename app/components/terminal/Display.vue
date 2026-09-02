@@ -5,9 +5,9 @@
       <span>80x24</span>
     </div>
     <div class="crt-terminal-content">
-      <div v-for="item in commands" class="crt-terminal-command-block">
+      <div v-for="item in commands" :key="item.cmd" class="crt-terminal-command-block">
         <p class="text-highlighted glow">guest@guskikalola:~$ {{ item.cmd }}</p>
-        <p v-for="line in item.output">> {{ line }}</p>
+        <p v-for="(line,i) in item.output" :key="i">> {{ line }}</p>
       </div>
 
     </div>
@@ -37,7 +37,8 @@ const commands = computed<{
     ]
   },
   {
-    cmd: "./estado.sh",
+    // cmd: "./estado.sh",
+    cmd: t("terminal.status.cmd"),
     output: [
       t("terminal.status.open"),
       t("terminal.status.learning")
@@ -49,9 +50,9 @@ const commands = computed<{
 
 <style scoped>
 .crt-terminal {
-  border: 1px var(--color-old-neutral-700) solid;
+  border: 1px var(--color-neutral-700) solid;
   background: var(--color-bg-terminal);
-  font-family: JetBrainsMono;
+  font-family: var(--font-mono);
   padding: 6px 12px;
 }
 

@@ -9,7 +9,21 @@
     "stack": "Node.js and TypeScript on the backend, React on the frontend, PostgreSQL and AWS.",
     "homelab": "On my own time I run a Proxmox homelab with about forty services: storage, media, a federated instance and a GPU box for local models. This site comes off that, not a hosting provider.",
     "site": "Built with Nuxt, by hand.",
-    "sourceLink": "Source on GitHub"
+    "sourceLink": "Source on GitHub",
+    "workExperience": {
+      "title": "Experience",
+      "years": "{n} year | {n} years",
+      "months": "{n} month | {n} months"
+    },
+    "remote": "Remote",
+    "base": "Base",
+    "languages": "Languages",
+    "aboutMe": {
+      "title": "About me",
+      "p1": "I'm Juan, a software engineer from the Basque Country. I graduated from UPV/EHU in 2024 and have since worked across almost every layer of a real product: from the backend to telephony and payment integrations. I currently lead two projects within the team.",
+      "p2": "Before that, during my internship, I built an interactive web viewer for 3D models with Three.js, with points of interest embedded in the model itself. That project confirmed what I enjoy most: making things look and feel right in the browser.",
+      "p3": "Outside work I maintain a homelab with self-hosted services, mod games, and experiment with local LLMs. This site is built with Nuxt and serves both as a showcase and as an excuse to code without deadlines."
+    }
   },
   "contact": {
     "me": "Email me"
@@ -23,8 +37,13 @@
       "misc": "Misc: docker, git, linux"
     },
     "status": {
+      "cmd": "./status.sh",
       "open": "[OK] open to offers",
       "learning": "[OK] eager to learn"
     }
+  },
+  "common": {
+    "yes": "Yes",
+    "softwareEngineer": "Software Engineer"
   }
 }

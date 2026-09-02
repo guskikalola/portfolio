@@ -35,11 +35,6 @@ export default defineNuxtConfig({
           defer: true,
           src: 'https://umami.guskikalola.com/lib.js',
           'data-website-id': '63ad4bde-d94b-463e-8d3c-5d7784a2c902'
-        },
-        {
-          defer: true,
-          src: 'https://umami.guskikalola.com/recorder.js',
-          'data-website-id': '63ad4bde-d94b-463e-8d3c-5d7784a2c902'
         }
       ]
     }

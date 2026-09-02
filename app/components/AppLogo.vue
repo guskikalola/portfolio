@@ -16,6 +16,6 @@
     display: flex;
     flex-direction: row;
     align-items: center;
-    font-family: JetBrainsMono;
+    font-family: var(--font-mono);
 }
 </style>

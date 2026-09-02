@@ -24,7 +24,7 @@ const classes = computed(() => ["lang-selector-item", "p-1", "border", "w-10", "
 
 <style lang="css" scoped>
 .lang-selector-item {
-    font-family: JetBrainsMono;
+    font-family: var(--font-mono);
     color: var(--color-neutral-700);
     display: flex;
     flex-direction: row;
