@@ -29,7 +29,8 @@
 <script setup lang="ts">
 import type { NavigationMenuItem } from '@nuxt/ui'
 
-// const route = useRoute()
+const { locale } = useI18n()
+useHead({ htmlAttrs: { lang: locale } })
 
 const items = computed < NavigationMenuItem[] > (() => [
   // {

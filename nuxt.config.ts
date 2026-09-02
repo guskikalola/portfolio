@@ -10,7 +10,8 @@ export default defineNuxtConfig({
           rel: 'icon',
           type: 'image/x-icon',
           href: '/favicon.ico'
-        }
+        },
+        { rel: 'preconnect', href: 'https://umami.guskikalola.com' }
       ],
       meta: [
         {
