@@ -20,7 +20,9 @@
         <NuxtPage />
       </div>
     </UMain>
-    <!-- <UFooter></UFooter> -->
+    <UFooter>
+      © 2026 GUSKIKALOLA
+    </UFooter>
   </UApp>
 </template>
 
