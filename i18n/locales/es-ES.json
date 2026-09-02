@@ -5,7 +5,7 @@
   "home": {
     "welcome": "Ingeniero de software. {highlight}",
     "welcomeHighlight": "Y administrador de mi propia infraestructura",
-    "intro": "Llevo dos proyectos de producto: bots de voz que atienden llamadas juntando reconocimiento de voz, un LLM y síntesis, y las integraciones con telefonía, pagos y WhatsApp.",
+    "intro": "Llevo dos proyectos de producto real: bots de voz que atienden llamadas juntando reconocimiento de voz, un LLM y síntesis, y las integraciones con telefonía, pagos y WhatsApp.",
     "stack": "Backend en Node.js y TypeScript, frontend en React, PostgreSQL y AWS.",
     "homelab": "Por mi cuenta tengo un homelab en Proxmox con unos cuarenta servicios: almacenamiento, media, una instancia federada y una VM con GPU para modelos locales. Esta web sale de ahí, no de un hosting.",
     "site": "Construido con Nuxt, a mano.",
@@ -20,7 +20,7 @@
     "languages": "Idiomas",
     "aboutMe": {
       "title": "Sobre mí",
-      "p1": "oy Juan, ingeniero de software del País Vasco. Me gradué en la UPV/EHU en 2024 y desde entonces he pasado por casi todas las capas de un producto real: del backend a las integraciones de telefonía y pagos. Ahora llevo dos proyectos dentro del equipo.",
+      "p1": "Soy Juan, ingeniero de software del País Vasco. Me gradué en la UPV/EHU en 2024 y desde entonces he pasado por casi todas las capas de un producto real: del backend a las integraciones de telefonía y pagos. Ahora llevo dos proyectos dentro del equipo.",
       "p2": "Antes, en mi periodo de prácticas, construí un visor web interactivo de modelos 3D con Three.js, con puntos de interés incrustados en el propio modelo. Fue el proyecto que me confirmó lo que más disfruto: hacer que las cosas se vean y se sientan bien en el navegador.",
       "p3": "Fuera del trabajo mantengo un homelab con servicios autoalojados, hago mods para juegos y experimento con LLMs en local. Esta web está hecha con Nuxt y sirve tanto de escaparate como de excusa para programar sin prisas."
     }
